@@ -15,4 +15,15 @@ public class Seat {
     public boolean isTaken() {
         return isTaken;
     }
+
+    public void reserve(){
+        this.isTaken = true;
+    }
+
+    public boolean equals(Seat seat) {
+        if(this.getId() == seat.getId()){
+            return true;
+        }
+        return false;
+    }
 }
