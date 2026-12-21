@@ -3,11 +3,19 @@ package zad4;
 public class Numberbox <T extends Number> {
     private T value;
 
+    public Numberbox(T value) {
+        this.value = value;
+    }
+
     public T getValue(){
         return this.value;
     }
 
+    public double doubleValue(){
+        return (this.value.doubleValue()) * 2;
+    }
+
     public double square(){
-        return Math.pow((double) this.value, 2.0); // to fisnish
+        return this.value.doubleValue() * this.value.doubleValue();
     }
 }
