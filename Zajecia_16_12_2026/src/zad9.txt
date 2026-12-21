@@ -1,0 +1,20 @@
+1. lista studentów w kolejności zapisów, dopuszczalne powtarzające się nazwiska
+List - ponieważ zachowuje kolejność, zezwala na duplikaty i pozwala na wyszukiwanie po indeksie
+
+2. unikalne adresy e-mail
+Set - ponieważ nie dopuszcza powtarzających się elementów zgodnie z ustalonymi zasadami równości
+
+3. zadania oczekujące do wykonania FIFO
+Queue - ponieważ pozwala wygodnie realizować zadania w kolejności ich pojawiania się
+
+4. historia operacji z możliwością obsługi obu końców
+Deque - ponieważ pozwala na wygodny dostęp z obu końców zawartości
+
+5. numer albumu → student
+Map - ponieważ pozwala każdemu numerowi albumu (klucz) przypisać konkretnego studenta (wartość)
+
+6. unikalne tagi artykułu
+Set - ponieważ nie pozwala na duplikaty zgodnie z przyjętymi zasadami równości
+
+7.kolejność odwiedzonych stron
+List - ponieważ zachowuje kolejność
