@@ -21,4 +21,16 @@ public class Student {
     public String toString() {
         return "%s: %d".formatted(this.name, this.points);
     }
+
+    @Override
+    public boolean equals(Object obj) {
+        Student student = (Student) obj;
+
+        return this.points == student.points;
+    }
+
+    @Override
+    public int hashCode() {
+        return points*4;
+    }
 }
